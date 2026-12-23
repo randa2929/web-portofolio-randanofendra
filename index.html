@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Muhammad Randa — Portfolio, Resume &amp; Brand</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+  <!-- Navigasi global: tetap terlihat saat pengguna berpindah section -->
+  <div class="site-header">
+    <nav class="site-nav container" aria-label="Navigasi utama">
+      <a href="#home" class="logo" aria-label="Randa, kembali ke beranda">RANDA<span>.</span></a>
+      <button class="menu-toggle" type="button" aria-label="Buka navigasi" aria-expanded="false" aria-controls="primaryNav"><span></span><span></span></button>
+      <ul class="nav-links" id="primaryNav">
+        <li><a href="#home" class="active">Home</a></li><li><a href="#about">About</a></li><li><a href="#services">Services</a></li><li><a href="#resume">Resume</a></li><li><a href="#portfolio">Projects</a></li><li><a href="#contact">Contact</a></li>
+      </ul>
+      <a href="#contact" class="btn-outline-nav">Let's Talk <span aria-hidden="true">↗</span></a>
+    </nav>
+  </div>
+
+  <!-- HERO: editorial three-column layout inspired by the reference -->
+  <header class="hero" id="home">
+    <div class="container hero-shell">
+
+      <div class="hero-editorial">
+        <div class="hero-copy">
+          <p class="eyebrow hero-kicker"><span class="availability-dot"></span> PERSONAL PORTFOLIO · INDONESIA</p>
+          <h1>Building digital<br><em>experiences</em><br>with purpose.</h1>
+          <p class="hero-description">Saya M. Randa Nofendra. Saya tertarik pada pengembangan web, perancangan antarmuka, dan membangun solusi digital yang bermanfaat.</p>
+          <div class="hero-actions"><a href="#portfolio" class="btn-primary">Explore Projects <span aria-hidden="true">↗</span></a><a href="#about" class="text-link">More about me <span aria-hidden="true">↓</span></a></div>
+        </div>
+
+        <div class="hero-visual" aria-label="Foto profil Randa">
+          <div class="visual-orbit orbit-one"></div><div class="visual-orbit orbit-two"></div>
+          <div class="portrait-frame"><img src="assets/img/profil-portofolio.png" alt="Foto profil M. Randa Nofendra"></div>
+          <span class="portrait-index">01 / CREATIVE DEVELOPER</span>
+          <span class="visual-stamp">DESIGN<br>&amp; BUILD</span>
+        </div>
+
+        <aside class="hero-aside">
+          <p class="aside-label">A LITTLE ABOUT ME</p>
+          <div class="aside-block"><span class="aside-number">01</span><div><strong>Web Development</strong><p>Membangun pengalaman web yang fungsional dan responsif.</p></div></div>
+          <div class="aside-block"><span class="aside-number">02</span><div><strong>UI / UX</strong><p>Menyusun tampilan yang jelas, konsisten, dan mudah digunakan.</p></div></div>
+          <div class="aside-block"><span class="aside-number">03</span><div><strong>Digital Projects</strong><p>Mengubah ide menjadi konsep dan produk digital.</p></div></div>
+          <a href="#contact" class="aside-link">Have a project in mind? <span>↗</span></a>
+        </aside>
+      </div>
+
+      <div class="hero-bottom"><div class="social-links"><span>FIND ME</span><a href="#contact" aria-label="Contact">CONTACT ↗</a><a href="#portfolio">PROJECTS ↗</a></div><a href="#about" class="scroll-cue"><span></span> SCROLL TO EXPLORE</a><p class="hero-caption">Thoughtful design. Useful technology.</p></div>
+    </div>
+  </header>
+
+  <!-- 01 ABOUT ME -->
+  <section id="about">
+    <div class="container">
+      <div class="section-top">
+        <div>
+          <p class="eyebrow">Discover</p>
+          <h2 class="section-heading">About Me</h2>
+        </div>
+        <div class="section-index">01</div>
+      </div>
+
+      <div class="about-grid">
+        <img
+          src="assets/img/profil-portofolio.png"
+          alt="Potret About Me"
+          class="about-photo"
+        >
+
+        <div>
+          <p class="about-bio">
+            Saya adalah M. Randa Nofendra, seseorang yang memiliki ketertarikan pada pengembangan website dan aplikasi. Saya senang mempelajari teknologi, menyusun solusi dari sebuah kebutuhan, serta mengembangkan antarmuka yang mudah dipahami dan nyaman digunakan.
+          </p>
+
+          <div class="info-box">
+            <div class="info-item"><strong>Nama:</strong> <span>M. Randa Nofendra</span></div>
+            <div class="info-item"><strong>Fokus:</strong> <span>Web &amp; Digital Product</span></div>
+            <div class="info-item"><strong>Minat:</strong> <span>UI/UX Design</span></div>
+            <div class="info-item"><strong>Lokasi:</strong> <span>Indonesia</span></div>
+          </div>
+
+          <a href="#contact" class="btn-primary">Mari Terhubung <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 02 MY SERVICES -->
+  <section id="services" class="alt-section">
+    <div class="container">
+      <div class="section-top">
+        <div>
+          <p class="eyebrow">What I Do</p>
+          <h2 class="section-heading">My Services</h2>
+        </div>
+        <div class="section-index">02</div>
+      </div>
+
+      <div class="services-grid">
+        <div class="service-card">
+          <svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+            <path d="M12 19l7-7 3 3-7 7-3-3z"/>
+            <path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/>
+            <path d="M2 2l7.586 7.586"/>
+          </svg>
+          <h3>Web &amp; System Development</h3>
+          <p>Membangun aplikasi web responsif, terstruktur, dan mudah dikembangkan sesuai kebutuhan bisnis atau tim.</p>
+        </div>
+
+        <div class="service-card">
+          <svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+            <circle cx="11" cy="11" r="7"/>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"/>
+            <path d="M8 11h6M11 8v6"/>
+          </svg>
+          <h3>UI/UX &amp; Brand Identity</h3>
+          <p>Merancang antarmuka modern serta identitas visual yang konsisten untuk produk digital maupun brand.</p>
+        </div>
+
+        <div class="service-card">
+          <svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+            <rect x="3" y="4" width="18" height="12" rx="2"/>
+            <path d="M8 20h8M12 16v4"/>
+            <path d="M7 9h4M7 12h2"/>
+          </svg>
+          <h3>Product &amp; Startup Scaling</h3>
+          <p>Mengembangkan purwarupa hingga produk siap rilis bersama rekan tim atau investor potensial.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 03 RESUME (PENGALAMAN, PENDIDIKAN & SKILL) -->
+  <section id="resume">
+    <div class="container">
+      <div class="section-top">
+        <div>
+          <p class="eyebrow">Qualification &amp; Skills</p>
+          <h2 class="section-heading">Resume</h2>
+        </div>
+        <div class="section-index">03</div>
+      </div>
+
+      <div class="resume-grid">
+        <div>
+          <h3 class="resume-subhead">Experience &amp; Education</h3>
+          <div class="timeline">
+            <div class="timeline-item">
+              <span class="period">PROJECT / KERJA PRAKTIK</span>
+              <h4>Sistem E-Tiket untuk Problem &amp; Solving</h4>
+              <p class="place">PT. Toyo Kanetsu Indonesia</p>
+              <p class="desc">Pengembangan sistem berbasis web untuk membantu proses permintaan pelanggan dalam penanganan problem dan solusi.</p>
+            </div>
+            <div class="timeline-item">
+              <span class="period">LEARNING JOURNEY</span>
+              <h4>Web &amp; Application Development</h4>
+              <p class="place">Pengembangan kompetensi</p>
+              <p class="desc">Mempelajari pengembangan antarmuka, logika JavaScript, pemrograman PHP, serta pengelolaan basis data.</p>
+            </div>
+          </div>
+        </div>
+        <div>
+          <h3 class="resume-subhead">Core Skills</h3>
+          <div class="skills-box">
+            <div class="skill-row">
+              <div class="skill-meta"><span>HTML5 / CSS3 / Responsive UI</span><span>92%</span></div>
+              <div class="skill-bar"><div class="skill-fill" style="width: 92%;"></div></div>
+            </div>
+
+            <div class="skill-row">
+              <div class="skill-meta"><span>JavaScript / Frontend Logic</span><span>85%</span></div>
+              <div class="skill-bar"><div class="skill-fill" style="width: 85%;"></div></div>
+            </div>
+
+            <div class="skill-row">
+              <div class="skill-meta"><span>PHP / Backend &amp; API</span><span>88%</span></div>
+              <div class="skill-bar"><div class="skill-fill" style="width: 88%;"></div></div>
+            </div>
+
+            <div class="skill-row">
+              <div class="skill-meta"><span>SQL / Database Design</span><span>86%</span></div>
+              <div class="skill-bar"><div class="skill-fill" style="width: 86%;"></div></div>
+            </div>
+
+            <div class="skill-row">
+              <div class="skill-meta"><span>Visual Editing &amp; Brand Assets</span><span>84%</span></div>
+              <div class="skill-bar"><div class="skill-fill" style="width: 84%;"></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 04 PORTFOLIO + SLOT FOTO BRAND + INVESTOR COLLAB -->
+  <section id="portfolio" class="alt-section">
+    <div class="container">
+      <div class="section-top">
+        <div>
+          <p class="eyebrow">Selected Works &amp; Brand</p>
+          <h2 class="section-heading">Portfolio</h2>
+        </div>
+        <div class="section-index">04</div>
+      </div>
+
+      <div class="project-intro"><p>Selected work &amp; experiments</p><span>Gunakan tombol navigasi untuk menjelajahi beberapa proyek.</span></div>
+      <div class="project-stage" id="projectStage" data-theme="montirku">
+        <div class="project-stage-top"><span class="stage-label">FEATURED PROJECT <b id="projectCounter">01 / 03</b></span><div class="carousel-controls"><button type="button" id="projectPrev" aria-label="Proyek sebelumnya">←</button><button type="button" id="projectNext" aria-label="Proyek berikutnya">→</button></div></div>
+        <div class="project-slide active" data-theme="montirku">
+          <div class="project-copy"><span class="project-type">01 — APPLICATION CONCEPT</span><h3>Montirku<span>.</span></h3><p>Konsep aplikasi layanan montir yang menghubungkan pengguna dengan layanan perbaikan kendaraan. Identitas proyek menggunakan navy dan hijau yang diambil dari logo Montirku.</p><div class="project-tags"><span>Mobile App</span><span>Service Platform</span><span>UI Concept</span></div><a href="#contact" class="project-link">Discuss this project <span>↗</span></a></div>
+          <div class="project-art montirku-art"><div class="art-glow"></div><div class="logo-card"><img src="assets/img/montirku-logo.png" alt="Logo Montirku"></div><span class="art-caption">MONTIRKU · SERVICE MADE EASIER</span></div>
+        </div>
+        <div class="project-slide" data-theme="neutral" hidden>
+          <div class="project-copy"><span class="project-type">02 — WEB SYSTEM</span><h3>E-Ticketing<span>.</span></h3><p>Sistem tiket elektronik untuk permintaan pelanggan dalam menangani problem dan solusi. Proyek Kerja Praktik yang berfokus pada alur pengajuan dan penanganan tiket.</p><div class="project-tags"><span>PHP</span><span>MySQL</span><span>Web Application</span></div><a href="#contact" class="project-link">Discuss this project <span>↗</span></a></div>
+          <div class="project-art ticket-art"><div class="ticket-window"><div class="window-dots"><i></i><i></i><i></i></div><div class="ticket-mark">TICKET<span> / SUPPORT</span></div><div class="ticket-line wide"></div><div class="ticket-line"></div><div class="ticket-status">REQUEST RECEIVED <b>→</b></div></div><span class="art-caption">REQUEST · TRACK · RESOLVE</span></div>
+        </div>
+        <div class="project-slide" data-theme="neutral" hidden>
+          <div class="project-copy"><span class="project-type">03 — PERSONAL WEBSITE</span><h3>Web Experiences<span>.</span></h3><p>Kumpulan eksplorasi antarmuka dan halaman web yang berfokus pada struktur konten, konsistensi visual, serta pengalaman pengguna yang responsif.</p><div class="project-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div><a href="#contact" class="project-link">Discuss this project <span>↗</span></a></div>
+          <div class="project-art web-art"><div class="browser-card"><div class="window-dots"><i></i><i></i><i></i></div><div class="browser-heading">Ideas into<br><em>experiences.</em></div><div class="browser-lines"><i></i><i></i><i></i></div><div class="browser-button"></div></div><span class="art-caption">DESIGN · DEVELOP · ITERATE</span></div>
+        </div>
+        <div class="project-dots" aria-label="Pilih proyek"><button class="active" aria-label="Proyek 1" data-slide="0"></button><button aria-label="Proyek 2" data-slide="1"></button><button aria-label="Proyek 3" data-slide="2"></button></div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- 05 CONTACT (REKRUTMEN, INVESTOR & KOLABORASI) -->
+  <section id="contact">
+    <div class="container">
+      <div class="section-top">
+        <div>
+          <p class="eyebrow">Get In Touch</p>
+          <h2 class="section-heading">Contact</h2>
+        </div>
+        <div class="section-index">05</div>
+      </div>
+
+      <div class="contact-grid contact-grid-social">
+        <div class="contact-details">
+          <h3>Terbuka untuk Peluang Kerja &amp; Kerja Sama</h3>
+          <p>
+            Mari terhubung untuk berdiskusi mengenai pengembangan website, ide produk digital, kolaborasi, maupun peluang proyek yang relevan. Pilih salah satu kanal di bawah untuk menghubungi saya.
+          </p>
+          <div class="contact-note">
+            <span class="contact-note-mark" aria-hidden="true">✳</span>
+            <span>Respons dan diskusi lebih lanjut dapat dilakukan melalui WhatsApp atau Instagram.</span>
+          </div>
+        </div>
+
+        <div class="contact-socials" aria-label="Media sosial dan kontak Randa">
+          <a class="contact-social-link whatsapp-link" href="https://wa.me/" target="_blank" rel="noopener noreferrer" aria-label="Hubungi Randa melalui WhatsApp">
+            <span class="social-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" role="img"><path d="M20.5 3.5A11.8 11.8 0 0 0 2 17.7L.5 23.5l6-1.6A11.8 11.8 0 0 0 23.5 11a11.7 11.7 0 0 0-3-7.5ZM12 21a9.8 9.8 0 0 1-5-1.4l-.4-.2-3.5.9.9-3.4-.2-.4A9.8 9.8 0 1 1 12 21Zm5.4-7.3c-.3-.2-1.7-.9-2-.9s-.5-.2-.7.2-.8.9-1 1.1-.4.2-.7.1a8 8 0 0 1-2.4-1.5 9 9 0 0 1-1.7-2.1c-.2-.3 0-.5.1-.7l.5-.6.2-.5c.1-.2 0-.4 0-.6l-.9-2.1c-.2-.5-.5-.4-.7-.4h-.6c-.2 0-.6.1-.9.4s-1.2 1.2-1.2 2.8 1.2 3.2 1.4 3.4a12.7 12.7 0 0 0 4.9 4.3c.7.3 1.2.5 1.6.6.7.2 1.3.2 1.8.1.6-.1 1.7-.7 1.9-1.4.2-.7.2-1.3.1-1.4s-.2-.2-.5-.4Z"/></svg>
+            </span>
+            <span class="contact-social-copy"><small>CHAT DIRECTLY</small><strong>WhatsApp</strong><span>Diskusi dan komunikasi cepat</span></span>
+            <span class="social-arrow" aria-hidden="true">↗</span>
+          </a>
+          <a class="contact-social-link instagram-link" href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Kunjungi Instagram Randa">
+            <span class="social-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" role="img"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle class="instagram-dot" cx="17.5" cy="6.8" r="1"/></svg>
+            </span>
+            <span class="contact-social-copy"><small>FOLLOW &amp; CONNECT</small><strong>Instagram</strong><span>Lihat aktivitas dan karya terbaru</span></span>
+            <span class="social-arrow" aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>&copy; 2026 M. Randa Nofendra. All rights reserved.</span>
+      <a href="#home">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <script src="assets/js/script.js"></script>
+</body>
+</html>
